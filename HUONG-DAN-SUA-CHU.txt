@@ -1,0 +1,51 @@
+CÂY THÔNG NEON – HƯỚNG DẪN SỬA LỜI CHÚC (không cần biết code)
+==============================================================
+
+Mở index.html để xem cây thông. Thanh chọn kiểu đã được bỏ.
+Hiệu ứng còn lại có thể mở trực tiếp bằng cách thêm #2 vào cuối địa chỉ.
+
+Muốn gửi thẳng một kiểu cho người nhận: thêm #2 vào cuối địa chỉ, ví dụ  .../cay-thong-neon/#2
+
+SỬA CHỮ (một chỗ duy nhất, cả hai kiểu đổi theo):
+
+1. Giải nén file .zip vừa tải về (chuột phải > Extract All / Giải nén tất cả).
+
+2. Trong thư mục vừa giải nén, chuột phải vào file  noi-dung.js
+   > Open with (Mở bằng) > Notepad.
+
+3. Chỉ sửa chữ nằm GIỮA HAI DẤU NGOẶC KÉP. Ví dụ muốn đổi người nhận:
+       guiToi: "GỬI: Lê Thùy Trang",
+   sửa thành:
+       guiToi: "GỬI: tên người nhận",
+
+   Lưu ý:
+   - Giữ nguyên dấu ngoặc kép  "  và dấu phẩy  ,  ở cuối dòng.
+   - Không gõ thêm dấu ngoặc kép " bên trong câu.
+   - Muốn thêm một dòng lời chúc: chép thêm một dòng giống dòng cũ, kể cả dấu phẩy cuối.
+
+4. Bấm Ctrl + S để lưu. Đóng Notepad.
+
+5. Nhấp đúp vào index.html để mở bằng trình duyệt và xem thử.
+   Nếu trang trắng hoặc không đổi chữ: có thể bạn lỡ xoá mất dấu ngoặc kép hoặc dấu phẩy,
+   hãy mở lại noi-dung.js và kiểm tra.
+
+6. Tặng quà: nén cả thư mục lại thành .zip gửi cho người nhận và dặn họ mở file index.html.
+
+   QUAN TRỌNG VỀ IPHONE: iPhone KHÔNG chạy được file HTML mở trực tiếp (từ ứng dụng Tệp, từ
+   tin nhắn hay file đính kèm); chỉ hiện chữ trên nền trắng/đen. Người dùng iPhone cần nhận một
+   ĐƯỜNG LINK (https://...) và mở bằng Safari. Muốn tặng cho người dùng iPhone, hãy đăng thư mục
+   này lên một trang web (ví dụ GitHub Pages) rồi gửi link, đừng gửi file zip.
+   Đừng chép riêng lẻ một file: cả bốn file (index.html, kieu-1.html, kieu-2.html, noi-dung.js)
+   phải nằm chung một thư mục.
+
+Muốn có nhạc nền (tuỳ chọn):
+   1. Chép file nhạc .mp3 của bạn vào cùng thư mục với index.html.
+   2. Mở noi-dung.js, tìm dòng  nhac: "nhac-giang-sinh.mp3"  rồi sửa thành đúng tên file nhạc
+      của bạn (ví dụ  nhac: "bai-hat-cua-toi.mp3" ). Không sửa gì cũng được nếu bạn đã đặt tên
+      file nhạc là nhac-giang-sinh.mp3.
+   3. Lưu lại (Ctrl + S) rồi mở lại index.html. Bấm vào trang một lần để nhạc phát.
+   Lưu ý: Windows thường ẩn đuôi .mp3 của file. Muốn thấy đuôi file: trong File Explorer bấm
+   thẻ "View" (Xem), chọn "Show" (Hiển thị) rồi tick "File name extensions" (Phần mở rộng tên tệp).
+   Không có file nhạc thì nút "Nhạc" tự ẩn.
+
+Mẹo: bấm vào hộp quà dưới gốc cây để hiện câu chúc ngẫu nhiên.

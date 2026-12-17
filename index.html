@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05050a">
+  <title>Cây Thông Neon</title>
+  <script src="noi-dung.js"></script>
+  <script>
+    // Cập nhật tiêu đề tab nếu noi-dung.js có khai báo tenTab
+    if (window.NOI_DUNG && typeof NOI_DUNG.tenTab === 'string') {
+      document.title = NOI_DUNG.tenTab;
+    }
+  </script>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #05050a;
+      overflow: hidden;
+    }
+    #khung {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100%;   /* dự phòng cho iPhone đời cũ chưa hiểu dvh */
+      height: 100dvh;
+      border: 0;
+      background: #05050a;
+      z-index: 1;
+    }
+    /* cảnh báo khi không đọc được noi-dung.js */
+    #loi-chu {
+      position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom));
+      z-index: 30; max-width: 560px; margin: 0 auto; padding: 10px 14px; border-radius: 14px;
+      background: rgba(60, 20, 30, .92); color: #fff; border: 1px solid rgba(255, 140, 140, .5);
+      font: 500 13.5px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <noscript>
+    <p style="position:fixed;left:16px;right:16px;top:30%;margin:0;text-align:center;color:#fff;font:500 16px/1.6 system-ui,-apple-system,sans-serif">
+      Thiệp cần chạy JavaScript. Trên iPhone hãy mở bằng <b>Safari</b> qua đường link (https://…), đừng mở trực tiếp file hay xem trước từ ứng dụng Tệp.
+    </p>
+  </noscript>
+  <iframe id="khung" title="Cây thông Giáng Sinh" allow="autoplay"></iframe>
+  <script>
+    let khung = document.getElementById('khung');
+    const FILE_KIEU = { 1: 'kieu-1.html', 2: 'kieu-2.html' };
+
+    // Xác định kiểu ban đầu từ location.hash
+    const hash = location.hash.toLowerCase();
+    let kieuHienTai = (hash === '#2' || hash === '#kieu-2') ? 2 : 1;
+    // đổi kiểu bằng cách thay hẳn iframe mới: chạy được cả khi mở trực tiếp file (file://) và không làm rác lịch sử Back
+    function doiKhung(kieu) {
+      const moi = khung.cloneNode(false);
+      moi.src = FILE_KIEU[kieu];
+      khung.replaceWith(moi);
+      khung = moi;
+    }
+
+    function chonKieu(kieuMoi, capNhatHash) {
+      if (kieuMoi === kieuHienTai) return;
+      kieuHienTai = kieuMoi;
+      doiKhung(kieuMoi);
+      if (capNhatHash !== false) history.replaceState(null, '', '#' + kieuMoi);
+    }
+
+    // gõ tay #1 / #2 vào thanh địa chỉ cũng đổi kiểu
+    window.addEventListener('hashchange', () => {
+      const h = location.hash.toLowerCase();
+      chonKieu((h === '#2' || h === '#kieu-2') ? 2 : 1, false);
+    });
+
+    // noi-dung.js thiếu hoặc gõ sai dấu ngoặc kép/dấu phẩy: báo rõ thay vì im lặng hiện chữ mặc định
+    if (!window.NOI_DUNG) {
+      const b = document.createElement('div');
+      b.id = 'loi-chu'; b.setAttribute('role', 'alert');
+      b.textContent = 'Chưa đọc được file noi-dung.js nên đang hiện chữ mặc định. Hãy kiểm tra file này nằm cùng thư mục với index.html và các dấu ngoặc kép ", dấu phẩy , còn đủ. (Bấm để ẩn)';
+      b.addEventListener('click', () => b.remove());
+      document.body.appendChild(b);
+    }
+
+    khung.src = FILE_KIEU[kieuHienTai];
+  </script>
+</body>
+</html>
