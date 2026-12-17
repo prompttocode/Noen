@@ -1,5 +1,5 @@
 /* ======================================================================
-   ✏️  SỬA CHỮ Ở ĐÂY  ✏️   (một chỗ này, cả Kiểu 1 và Kiểu 2 đều đổi theo)
+   ✏️  SỬA CHỮ Ở ĐÂY  ✏️   (áp dụng cho tấm thiệp trong index.html)
    - Chỉ sửa phần chữ nằm GIỮA HAI DẤU NGOẶC KÉP  "  "
    - Không xoá dấu ngoặc kép, dấu phẩy ở cuối dòng, hay các dấu [ ] { }
    - Không gõ thêm dấu ngoặc kép " bên trong câu chữ

@@ -14,4 +14,4 @@ Mở http://127.0.0.1:5173 trong trình duyệt.
 
 Sửa tên người nhận, lời chúc và nhạc nền trong `noi-dung.js`. Nhạc là tùy chọn; chép file MP3 vào cùng thư mục rồi đặt tên trong trường `nhac` để bật nhạc.
 
-Trang mở hiệu ứng mặc định ở `index.html`. Hiệu ứng còn lại vẫn có thể mở trực tiếp bằng địa chỉ `index.html#2`.
+Trang chỉ dùng một hiệu ứng cây thông trong `index.html`. Để triển khai GitHub Pages, vào Settings → Pages, chọn Deploy from a branch, nhánh main và thư mục / (root), rồi Save.

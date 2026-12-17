@@ -1,12 +1,10 @@
 CÂY THÔNG NEON – HƯỚNG DẪN SỬA LỜI CHÚC (không cần biết code)
 ==============================================================
 
-Mở index.html để xem cây thông. Thanh chọn kiểu đã được bỏ.
-Hiệu ứng còn lại có thể mở trực tiếp bằng cách thêm #2 vào cuối địa chỉ.
+Mở index.html để xem cây thông. Trang chỉ dùng một kiểu cây thông.
+Có thể triển khai trực tiếp bằng GitHub Pages với nhánh main và thư mục gốc của repo.
 
-Muốn gửi thẳng một kiểu cho người nhận: thêm #2 vào cuối địa chỉ, ví dụ  .../cay-thong-neon/#2
-
-SỬA CHỮ (một chỗ duy nhất, cả hai kiểu đổi theo):
+SỬA CHỮ (một chỗ duy nhất, tấm thiệp đổi theo):
 
 1. Giải nén file .zip vừa tải về (chuột phải > Extract All / Giải nén tất cả).
 
@@ -35,7 +33,7 @@ SỬA CHỮ (một chỗ duy nhất, cả hai kiểu đổi theo):
    tin nhắn hay file đính kèm); chỉ hiện chữ trên nền trắng/đen. Người dùng iPhone cần nhận một
    ĐƯỜNG LINK (https://...) và mở bằng Safari. Muốn tặng cho người dùng iPhone, hãy đăng thư mục
    này lên một trang web (ví dụ GitHub Pages) rồi gửi link, đừng gửi file zip.
-   Đừng chép riêng lẻ một file: cả bốn file (index.html, kieu-1.html, kieu-2.html, noi-dung.js)
+   Đừng chép riêng lẻ một file: cả hai file (index.html, noi-dung.js)
    phải nằm chung một thư mục.
 
 Muốn có nhạc nền (tuỳ chọn):
